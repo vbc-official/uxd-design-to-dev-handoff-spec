@@ -1,0 +1,17 @@
+{
+  "name": "uxd-design-to-dev-handoff-spec",
+  "displayName": "Complete Design-to-Engineering Specs Covering States and Edge Cases (Đặc tả bàn giao Design-to-Dev đầy đủ trạng thái và trường hợp biên)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-design-to-dev-handoff-spec",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Complete Design-to-Engineering Specs Covering States and Edge Cases | Đặc tả bàn giao Design-to-Dev đầy đủ trạng thái và trường hợp biên - Tạo tài liệu bàn giao từ thiết kế sang kỹ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-design-to-dev-handoff-spec (Đặc tả bàn giao Design-to-Dev đầy đủ trạng thái và trường hợp biên) to my current task",
+    "Validate inputs and checklist for uxd-design-to-dev-handoff-spec"
+  ]
+}
